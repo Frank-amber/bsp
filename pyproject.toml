@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bsp-toolkit"
+version = "0.1.0"
+description = "Embedded Board Support Package (C99) & Power-Electronics Engineering Toolkit (Python)"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+authors = [{ name = "Frank-amber" }]
+keywords = ["embedded", "bsp", "modbus", "power-electronics", "thermal", "dfm", "c99"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: C",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Software Development :: Embedded Systems",
+]
+
+[project.scripts]
+bsp-cli = "bsp_toolkit.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Frank-amber/bsp"
+Repository = "https://github.com/Frank-amber/bsp"
+Issues = "https://github.com/Frank-amber/bsp/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]

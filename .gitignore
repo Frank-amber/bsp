@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+
+# C / CMake
+c_bsp/build/
+*.o
+*.a
+*.exe
+
+# Local helper scripts & OS files
+auto_push.ps1
+一键上传GitHub.bat
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
