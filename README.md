@@ -21,6 +21,17 @@ An open-source, zero-dependency engineering toolkit combining portable **C99 emb
 
 ---
 
+## Standalone Repositories / 独立模块仓库
+
+Each core module is also maintained as an independent open-source repository:
+
+- **[c-bsp-core](https://github.com/Frank-amber/c-bsp-core)** — Zero-allocation C99 embedded BSP primitives (ring buffer, CRC-16, anti-windup PID, EMA/median filters, wrap-around-safe soft timers).
+- **[modbus-rtu-kit](https://github.com/Frank-amber/modbus-rtu-kit)** — Zero-dependency Python Modbus RTU codec, VFD register-map decoder, and mock slave CLI.
+- **[power-thermal-calc](https://github.com/Frank-amber/power-thermal-calc)** — Coupled electro-thermal loss solver for SiC/MOSFET inverters and forced-convection heatsink estimator.
+- **[enclosure-dfm-kit](https://github.com/Frank-amber/enclosure-dfm-kit)** — Mechanical enclosure DFM (IP67 O-ring, mold draft, snap-fit) and IPC-2221 PCB trace/clearance calculator.
+
+---
+
 ## Quick Start / 快速开始
 
 ### 1. Python Toolkit & CLI
